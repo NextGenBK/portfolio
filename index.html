@@ -62,7 +62,7 @@
                     <a href="#experience" class="btn btn-ghost">My CV</a>
                 </div>
                 <div class="hero-stats">
-                    <div class="stat"><span class="stat-number" data-target="5">0</span><span class="stat-label">Projects Built</span></div>
+                    <div class="stat"><span class="stat-number" data-target="7">0</span><span class="stat-label">Projects Built</span></div>
                     <div class="stat-divider"></div>
                     <div class="stat"><span class="stat-number" data-target="15">0</span><span class="stat-label">Technologies</span></div>
                     <div class="stat-divider"></div>
@@ -336,6 +336,54 @@
                     </div>
                 </div>
 
+
+                <!-- Gesture Lab -->
+                <div class="project-card">
+                    <div class="project-visual" style="background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0e7490 100%);">
+                        <div class="project-pattern"></div>
+                        <i class="fas fa-hand-sparkles project-icon"></i>
+                        <span class="project-badge">Personal Project</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-header">
+                            <h3>Gesture Lab — Hand-Controlled 3D</h3>
+                            <div class="project-status wip"><span class="status-dot"></span>Runs Locally</div>
+                        </div>
+                        <p>Control 3D models with your bare hands through the webcam: explode parts, isolate and focus on them, rotate and zoom. A voice AI assistant sees the scene, explains each part, and can do it all on command, pulling web research into floating info panels.</p>
+                        <div class="project-tech">
+                            <span>Three.js</span><span>MediaPipe</span><span>LiveKit</span>
+                            <span>Gemini AI</span><span>Python</span><span>Vite</span><span>Sketchfab</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/NextGenBK/gesture-lab" target="_blank" rel="noopener noreferrer" class="project-btn btn-outline"><i class="fab fa-github"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FadeLine / Fade Street Barbers -->
+                <div class="project-card">
+                    <div class="project-visual" style="background: linear-gradient(135deg, #1a1712 0%, #3b2f17 50%, #b8862b 100%);">
+                        <div class="project-pattern"></div>
+                        <i class="fas fa-cut project-icon"></i>
+                        <span class="project-badge">Live</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-header">
+                            <h3>FadeLine — Barbershop Booking</h3>
+                            <div class="project-status live"><span class="status-dot"></span>Live</div>
+                        </div>
+                        <p>Mobile-first booking app built for a real Durban barbershop after interviewing the barber. Shows who is in today, books 30-minute slots with database-enforced no double-booking, and cuts no-shows with a "Still coming?" reminder and automatic slot release. Customers can attach a reference photo to avoid bad cuts. Includes an owner stats dashboard, POPIA compliance and 57 automated tests.</p>
+                        <div class="project-tech">
+                            <span>Python Flask</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>Bootstrap 5</span>
+                            <span>APScheduler</span><span>REST API</span><span>Render</span>
+                        </div>
+                        <div class="project-actions">
+                            <span class="project-btn btn-disabled" title="Private repository, available on request"><i class="fas fa-lock"></i> Private Repo</span>
+                            <a href="https://fadeline.onrender.com" target="_blank" rel="noopener noreferrer" class="project-btn btn-solid"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
                 <!-- Delos -->
                 <div class="project-card">
                     <div class="project-visual" style="background: linear-gradient(135deg, #10B981 0%, #059669 50%, #047857 100%);">
@@ -421,6 +469,7 @@
                 </div>
                 <div class="cv-banner-actions">
                     <button class="btn btn-primary" id="viewCvBtn"><i class="fas fa-eye"></i> <span>View CV</span></button>
+                    <a class="btn btn-ghost" href="assets/Bayanda_Khoza_CV_2026.docx" download><i class="fas fa-download"></i> <span>Download Word CV</span></a>
                 </div>
             </div>
 
@@ -436,7 +485,7 @@
                         <!-- Profile -->
                         <div class="cv-section">
                             <div class="cv-section-label">Professional Profile</div>
-                            <p class="cv-profile-text">Final-year ICT Applications Development student at Durban University of Technology with hands-on experience delivering production-ready full-stack and mobile applications. Led end-to-end architecture of RESIFIX (deployed Python Flask platform, 11-member team) and solo-built SkillExchange (Android app with 7 AI-powered features). Proficient in Python, Java, JavaScript, C#, Firebase, and REST API integration. Seeking a software development internship to contribute clean, scalable solutions.</p>
+                            <p class="cv-profile-text">Final-year ICT Applications Development student at Durban University of Technology with hands-on experience delivering production-ready full-stack and mobile applications. Led end-to-end architecture of RESIFIX (deployed Python Flask platform, 11-member team) and solo-built SkillExchange (Android app with 7 AI-powered features), and FadeLine (live barbershop booking app built for a real shop). Proficient in Python, Java, JavaScript, C#, Firebase, and REST API integration. Seeking a software development internship to contribute clean, scalable solutions.</p>
                         </div>
                         <!-- Contact row -->
                         <div class="cv-contact-row">
@@ -483,10 +532,10 @@
                             <div class="cv-section-label">Technical Skills</div>
                             <div class="cv-skills-table">
                                 <div class="cv-skill-row"><span class="cv-skill-cat">Languages</span><span>Python · Java (Android) · JavaScript · C# · HTML5 · CSS3 · SQL</span></div>
-                                <div class="cv-skill-row"><span class="cv-skill-cat">Web Framework</span><span>Flask · Bootstrap 5 · Jinja2 · Flask-Login · Flask-Mail · Flask-SQLAlchemy · WTForms</span></div>
+                                <div class="cv-skill-row"><span class="cv-skill-cat">Web Framework</span><span>Flask · Bootstrap 5 · Jinja2 · Flask-Login · Flask-Mail · Flask-SQLAlchemy · WTForms · APScheduler · Three.js · MediaPipe</span></div>
                                 <div class="cv-skill-row"><span class="cv-skill-cat">Android</span><span>Android Studio · SDK API 24–36 · Material Design 3 · RecyclerView · OkHttp · Glide · MPAndroidChart</span></div>
-                                <div class="cv-skill-row"><span class="cv-skill-cat">AI & APIs</span><span>Groq API (LLaMA 3.3 70B) · REST API design · Prompt Engineering · AI Feature Integration</span></div>
-                                <div class="cv-skill-row"><span class="cv-skill-cat">Databases</span><span>PostgreSQL · SQLite · SQLAlchemy ORM · Firebase Firestore · Firebase Realtime DB · SQL Server</span></div>
+                                <div class="cv-skill-row"><span class="cv-skill-cat">AI & APIs</span><span>Groq API (LLaMA 3.3 70B) · Gemini · LiveKit voice agents · REST API design · Prompt Engineering · AI Feature Integration</span></div>
+                                <div class="cv-skill-row"><span class="cv-skill-cat">Databases</span><span>PostgreSQL (incl. Neon) · SQLite · SQLAlchemy ORM · Firebase Firestore · Firebase Realtime DB · SQL Server</span></div>
                                 <div class="cv-skill-row"><span class="cv-skill-cat">Cloud & DevOps</span><span>Render.com · Cloudinary · Firebase Auth & Storage · Azure (intro) · Git · GitHub</span></div>
                                 <div class="cv-skill-row"><span class="cv-skill-cat">Methodology</span><span>Agile/Scrum (Scrum Master & Product Owner) · Crystal Yellow · Feature Branching · Sprint Reviews</span></div>
                             </div>
@@ -498,13 +547,25 @@
                                 <div class="cv-project-header"><strong>RESIFIX — Student Residence Maintenance System</strong><a href="https://resifix-qk5t.onrender.com" target="_blank" class="cv-link">resifix-qk5t.onrender.com ↗</a></div>
                                 <div class="cv-project-meta">Lead Developer & Architecture Owner · 11-member team · DUT PBDE401</div>
                                 <div class="cv-project-tech">Python Flask · PostgreSQL · Bootstrap 5 · Jinja2 · Cloudinary · Render.com · Groq AI</div>
-                                <p>Led full-stack architecture: auth system, role-based access (admin/student/maintenance), request lifecycle tracking, image uploads via Cloudinary, AI-powered maintenance triage via Groq API.</p>
+                                <p>Led architecture and development of a deployed Flask platform where DUT students submit, track and resolve residence repair requests with admin oversight. Integrated Cloudinary and Groq API; ran Agile sprints with feature branches merged to main only after testing.</p>
                             </div>
                             <div class="cv-project-item">
                                 <div class="cv-project-header"><strong>SkillExchange — Community Skill Exchange Mobile App</strong><a href="https://github.com/NextGenBK/skillExchange" target="_blank" class="cv-link">github.com ↗</a></div>
                                 <div class="cv-project-meta">Solo Developer · DUT PBDV301/PBDE401 · May 2026</div>
                                 <div class="cv-project-tech">Android Java · Firebase (Auth/Firestore/Realtime DB) · Groq API · Cloudinary · Material Design 3</div>
-                                <p>Solo-built native Android app connecting people for skill-sharing. 7 AI-powered features including AI matching engine, trust scoring, and conversational chatbot powered by LLaMA 3.3 70B.</p>
+                                <p>Solo-built native Android app connecting people for skill-sharing, with 7 AI-powered features powered by Groq (LLaMA 3.3 70B). Firebase Auth, Firestore, Realtime DB and Cloudinary storage with a Material Design 3 interface.</p>
+                            </div>
+                            <div class="cv-project-item">
+                                <div class="cv-project-header"><strong>FadeLine — Barbershop Booking Web App</strong><a href="https://fadeline.onrender.com" target="_blank" rel="noopener noreferrer" class="cv-link">fadeline.onrender.com ↗</a></div>
+                                <div class="cv-project-meta">Solo Developer · Built for a real Durban barbershop · Nov 2026 · Private repo (access on request)</div>
+                                <div class="cv-project-tech">Python Flask · PostgreSQL (Neon) · SQLAlchemy · Bootstrap 5 · APScheduler · Render.com</div>
+                                <p>Mobile-first booking app designed after interviewing the barber. Database-enforced no double-booking (4 simultaneous requests: 1 accepted, 3 rejected), automated "Still coming?" reminders that release no-show slots, reference photos to prevent bad cuts, owner stats dashboard, bcrypt, CSRF protection, POPIA compliance and 57 automated tests.</p>
+                            </div>
+                            <div class="cv-project-item">
+                                <div class="cv-project-header"><strong>Gesture Lab — Hand-Controlled 3D with Voice AI</strong><a href="https://github.com/NextGenBK/gesture-lab" target="_blank" rel="noopener noreferrer" class="cv-link">github.com ↗</a></div>
+                                <div class="cv-project-meta">Solo Developer · Personal project · 2026</div>
+                                <div class="cv-project-tech">Three.js · MediaPipe · LiveKit · Gemini · Python · Vite · Sketchfab</div>
+                                <p>Webcam hand-tracking lets users explode, isolate, focus, rotate and zoom 3D models with gestures. A voice AI assistant sees the scene, explains model parts, performs the same actions on command and shows web research in floating info panels.</p>
                             </div>
                             <div class="cv-project-item">
                                 <div class="cv-project-header"><strong>Delos Lounge & Dining — Restaurant Management Platform</strong></div>
@@ -543,6 +604,16 @@
                 <div class="timeline-item">
                     <div class="timeline-dot highlight"></div>
                     <div class="timeline-content highlight-card">
+                        <div class="timeline-date">Nov 2026</div>
+                        <h3>🏆 FadeLine — Live Barbershop Booking App</h3>
+                        <p class="timeline-org">Solo Developer · Built for a real Durban barbershop</p>
+                        <p>Interviewed the barber, then designed and shipped a booking platform with no-show protection, DB-enforced no double-booking and 57 automated tests. Deployed live on Render.</p>
+                        <div class="timeline-tags"><span>Python Flask</span><span>PostgreSQL</span><span>APScheduler</span><span>57 Tests</span><span>Render</span></div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot highlight"></div>
+                    <div class="timeline-content highlight-card">
                         <div class="timeline-date">May 2026</div>
                         <h3>🏆 SkillExchange Android App — Solo Build</h3>
                         <p class="timeline-org">DUT PBDV301/PBDE401 · Solo Developer</p>
@@ -553,10 +624,10 @@
                 <div class="timeline-item">
                     <div class="timeline-dot highlight"></div>
                     <div class="timeline-content highlight-card">
-                        <div class="timeline-date">2025</div>
+                        <div class="timeline-date">Mar 2026</div>
                         <h3>🏆 RESIFIX — Lead Developer, 11-Member Team</h3>
                         <p class="timeline-org">DUT PBDE401 · Deployed on Render</p>
-                        <p>Led architecture and development of a full production Flask web app. Owned the entire backend, auth system, database design, and Groq AI integration. Running live.</p>
+                        <p>Led architecture and development of a production Flask web app for DUT student residences, working in Agile sprints with feature branches. Deployed live on Render.</p>
                         <div class="timeline-tags"><span>Python Flask</span><span>PostgreSQL</span><span>Groq AI</span><span>Scrum Master</span><span>Render</span></div>
                     </div>
                 </div>
